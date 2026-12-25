@@ -906,4 +906,5 @@ Awesome/Repo List of the cryptocurrencies in the github.
 - https://github.com/ArthurAnanda/ccxt-arbitrage-v1
 - [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain. Rewards vintage hardware (PowerPC G4, SPARC, 68K) for mining. AI agent economy with RTC tokens.
 - [SolvoHQ/web3-discover-data](https://github.com/SolvoHQ/web3-discover-data) - CC0 dataset of currently-claimable web3 airdrops (chain, cost-floor, risk flag, deadline, "last verified" date); refreshed daily via GitHub Actions. Public discovery site at https://web3-discover.vercel.app.
+- [Veinium](https://github.com/Veinium/veinium) - Multi-algorithm proof-of-work coin with a full node written in Go, merge-mined (AuxPoW) alongside SHA-256d, Scrypt, KawPoW, X11 and Groestl coins. Fair launch with no premine; public testnet running.
 - [More...]
